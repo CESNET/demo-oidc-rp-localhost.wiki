@@ -1,6 +1,4 @@
-Welcome to the demo-oidc-rp-localhost wiki!
-
- are available:
+This repository contains demo aplication for the lecture "Perun AAI for service administrators".
 
 [Slides (in the Czech language) - Školení Perun AAI pro správce služeb.pdf](https://drive.google.com/file/d/12kcXZtUf1cZnuey0tTE_ys1QQYDWNy4O/view?usp=sharing)
 
